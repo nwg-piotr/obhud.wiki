@@ -1,4 +1,4 @@
-# Openbox HUD
+# About
 
 This script is intended to simplify assigning 
 laptop-specific keys and events to actions and display ~~slightly gnomish~~
