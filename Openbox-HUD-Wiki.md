@@ -15,7 +15,7 @@ battery state, and also suspend on critical battery level.
 ````
 obhud --autoconfig all
 ````
-Adds all the necessary keybindings in `~/home/config/openbox/rc.xml` and configure [Tint2](https://gitlab.com/o9000/tint2) AC- and battery-related commands in `~/home/config/tint2/tint2rc`. Use if you have Tint2 installed.
+Adds all the necessary keybindings in `~/home/config/openbox/rc.xml` and configures [Tint2](https://gitlab.com/o9000/tint2) AC- and battery-related commands in `~/home/config/tint2/tint2rc`. Use if you have Tint2 installed.
 ````
 obhud --autoconfig keys
 ````
