@@ -27,6 +27,7 @@ obhud --autoconfig tint2
 Only adds keybindings in `~/home/config/tint2/tint2rc`.
 
 ## Commands
+Read below if you'd like to configure commands on your own.
 ````
 obhud --autoconfig {keys} | {tint2} | {all} # described above
 obhud --volume {up} | {down} | {toggle}
