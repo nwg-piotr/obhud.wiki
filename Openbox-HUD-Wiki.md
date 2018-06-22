@@ -211,6 +211,3 @@ Section "Device"
 EndSection
 ````
 
-## Credits
-I used icons from [numix-gtk-theme](https://www.archlinux.org/packages/community/any/numix-gtk-theme)
-by [Numix Project](http://numixproject.org) as the base of the icon set. Thanks!
