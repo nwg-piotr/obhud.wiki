@@ -73,6 +73,16 @@ into the `<keyboard></keyboard>` section of your `rc.xml` file:
         <command>obhud --touchpad toggle</command>
       </action>
     </keybind>
+    <keybind key="XF86TouchpadOn">
+      <action name="Execute">
+        <command>obhud --touchpad on</command>
+      </action>
+    </keybind>
+    <keybind key="XF86TouchpadOff">
+      <action name="Execute">
+        <command>obhud --touchpad off</command>
+      </action>
+    </keybind>
 ````
 
 To make use of the battery-related commands, enter them in the 
