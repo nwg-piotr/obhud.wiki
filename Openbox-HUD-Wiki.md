@@ -1,7 +1,7 @@
 # About
 
 This script is intended to simplify assigning 
-laptop-specific keys and events to actions and display ~~slightly gnomish~~
+laptop-specific keys and events to actions and display
 graphical messages in [Openbox](http://openbox.org) window manager. 
 This way one can, for instance, change volume level or screen brightness 
 and see a graphical confirmation by just binding a key to a single 
@@ -10,6 +10,20 @@ preferences allows to see alerts concerning the AC and
 battery state, and also suspend on critical battery level.
 
 ![preview](http://nwg.pl/obhud/images/preview1.png)
+
+## Autoconfig
+````
+obhud --autoconfig all
+````
+- adds all the necessary keybindings in `~/home/config/openbox/rc.xml` and configure [Tint2](https://gitlab.com/o9000/tint2) AC- and battery-related commands in `~/home/config/tint2/tint2rc`. Use if you have Tint2 installed.
+````
+obhud --autoconfig keys
+````
+- only adds keybindings in `~/home/config/openbox/rc.xml`.
+````
+obhud --autoconfig tint2
+````
+- only adds keybindings in `~/home/config/tint2/tint2rc`.
 
 ## Usage
 ````
