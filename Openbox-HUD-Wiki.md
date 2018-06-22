@@ -24,7 +24,7 @@ Only adds keybindings in `~/home/config/openbox/rc.xml`.
 ````
 obhud --autoconfig tint2
 ````
-Only adds keybindings in `~/home/config/tint2/tint2rc`.
+Only adds event-related commands in `~/home/config/tint2/tint2rc`.
 
 ## Commands
 Read below if you'd like to configure commands on your own.
