@@ -12,6 +12,7 @@ battery state, and also suspend on critical battery level.
 ![preview](http://nwg.pl/obhud/images/preview1.png)
 
 ## Autoconfig
+If you've just installed the script, you can make use of `--autoconfig` options: 
 ````
 obhud --autoconfig all
 ````
