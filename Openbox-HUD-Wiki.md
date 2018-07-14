@@ -53,8 +53,7 @@ You can either assign commands to keys with [obkey](https://code.google.com/arch
 
 ![obkey](http://nwg.pl/obhud/images/obkey1.png)
 
-...or just paste the XML below 
-into the `<keyboard></keyboard>` section of your `rc.xml` file:
+...or just add the XML below to the `<keyboard></keyboard>` section of your `rc.xml` file:
 
 ````xml
     <keybind key="XF86MonBrightnessDown">
