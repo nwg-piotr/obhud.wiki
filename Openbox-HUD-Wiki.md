@@ -189,6 +189,12 @@ graphical notification.
 Turns the touchpad off with the `synclient TouchpadOff=1` command, displays
 graphical notification.
 
+### obhud --screens switch
+
+Switches primary / secondary display setup horizontally in order single -> clone -> secondary right -> secondary left; displays graphical notification:
+
+![volume](http://nwg.pl/obhud/images/screens-right.png)
+
 ## Installation
 I only packaged this script for Arch Linux. Please search
 the [obhud](https://aur.archlinux.org/packages/obhud) package in AUR.
