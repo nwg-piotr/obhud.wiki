@@ -97,6 +97,16 @@ into the `<keyboard></keyboard>` section of your `rc.xml` file:
         <command>obhud --touchpad off</command>
       </action>
     </keybind>
+    <keybind key="W-P">
+      <action name="Execute">
+        <command>obhud --screens switch</command>
+      </action>
+    </keybind>
+    <keybind key="S-W-P">
+      <action name="Execute">
+        <command>obhud --screens switchv</command>
+      </action>
+    </keybind>
 ````
 
 To make use of the battery-related commands, enter them in the 
