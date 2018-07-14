@@ -209,11 +209,11 @@ Clones primary display to secondary, displays graphical notification. Selects si
 
 ### obhud --screens right
 
-Sets the secondary display to right of the primary one, displays graphical notification. Selects single if secondary not attached.
+Sets the secondary display to the right of the primary one, displays graphical notification. Selects single if secondary not attached.
 
 ### obhud --screens left
 
-Sets the secondary display to left of the primary one, displays graphical notification. Selects single if secondary not attached.
+Sets the secondary display to the left of the primary one, displays graphical notification. Selects single if secondary not attached.
 
 ### obhud --screens above
 
