@@ -191,9 +191,43 @@ graphical notification.
 
 ### obhud --screens switch
 
-Switches primary / secondary display setup horizontally in order single -> clone -> secondary right -> secondary left; displays graphical notification:
+Switches primary / secondary display setup horizontally in order single -> clone -> secondary right -> secondary left; displays graphical notification. Assigned to Displays key / Super-P by default:
 
 ![volume](http://nwg.pl/obhud/images/screens-right.png)
+
+### obhud --screens switchv
+
+Switches primary / secondary display setup vertically in order single -> clone -> secondary above -> secondary below; displays graphical notification. Assigned to Shift-Displays key / Shift-Super-P by default.
+
+### obhud --screens single
+
+Selects primary display only, turns secondary off, displays graphical notification.
+
+### obhud --screens clone
+
+Clones primary display to secondary, displays graphical notification. Selects single if secondary not attached.
+
+### obhud --screens right
+
+Sets the secondary display to right of the primary one, displays graphical notification. Selects single if secondary not attached.
+
+### obhud --screens left
+
+Sets the secondary display to left of the primary one, displays graphical notification. Selects single if secondary not attached.
+
+### obhud --screens above
+
+Sets the secondary display above the primary one, displays graphical notification. Selects single if secondary not attached.
+
+### obhud --screens below
+
+Sets the secondary display below the primary one, displays graphical notification. Selects single if secondary not attached.
+
+### obhud --screens detect
+
+Detects attached displays. Usually no need to use from the command line.
+
+**Note: it makes sense to add a command like `obhud --screens right` (change to match your preferred setup) to your `autoconfig` file. In case the secondary display is currently detached, the single setup will be chosen automatically.**
 
 ## Installation
 I only packaged this script for Arch Linux. Please search
