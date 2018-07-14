@@ -46,6 +46,8 @@ obhud --brightness {up} | {down}
 obhud --battery {low} | {full}
 obhud --ac {connected} | {disconnected}
 obhud --touchpad {on} | {off} | {toggle}
+obhud --autoconfig {keys} | {tint2} | {all}
+obhud --screens {switch} | {switchv} | {single} | {clone} | {right} | {left} | {above} | {below} | {detect}
 ````
 You can either assign commands to keys with [obkey](https://code.google.com/archive/p/obkey)...
 
