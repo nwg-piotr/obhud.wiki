@@ -9,6 +9,9 @@ command. Furthermore - assigning a command in [Tint2](https://gitlab.com/o9000/t
 preferences allows to see alerts concerning the AC and
 battery state, and also suspend on critical battery level.
 
+Since the 0.1.4 version the script also handles `xrandr` commands to switch primary / secondary display setup.
+You can set a single display, clone primary to secondary or set the secondary display right, left, above or below the primary one.
+
 ![preview](http://nwg.pl/obhud/images/preview1.png)
 
 ## Autoconfig
