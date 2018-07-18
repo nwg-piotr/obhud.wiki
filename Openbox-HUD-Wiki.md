@@ -20,7 +20,7 @@ You can either type `obhud` in terminal, and use the menu described in README, o
 
 **1:**
 
-If you've just installed Obhud, you can make use of `--autoconfig` options. Type in terminal:
+If you've just installed Obhud, or upgraded from below 0.1.4 version, you can make use of `--autoconfig` options. Type in terminal:
 ````
 obhud --autoconfig all
 ````
