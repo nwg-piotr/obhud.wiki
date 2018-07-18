@@ -16,6 +16,8 @@ You can set a single display, clone primary to secondary or set the secondary di
 
 ## Autoconfig
 
+You can either type `obhud` in terminal, and use the menu described in README, of use the command line as below.
+
 **1:**
 
 If you've just installed the script, you can make use of `--autoconfig` options. Type in terminal:
