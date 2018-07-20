@@ -153,6 +153,11 @@ graphical notification.
 Displays graphical notification (10 seconds long), then suspends 
 the system with `systemctl suspend`.
 
+### obhud --battery LOW
+
+Plays sound warning (2 seconds), displays graphical notification (10 seconds), then suspends 
+the system with `systemctl suspend`.
+
 ![battery-low](http://nwg.pl/obhud/images/battery-low.png)
 
 ### obhud --battery full
