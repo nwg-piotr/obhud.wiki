@@ -45,7 +45,7 @@ Read below if you'd like to configure commands on your own.
 ````
 obhud --volume {up} | {down} | {toggle}
 obhud --brightness {up} | {down}
-obhud --battery {low} | {full}
+obhud --battery {low} | {LOW} | {full}
 obhud --ac {connected} | {disconnected}
 obhud --touchpad {on} | {off} | {toggle}
 obhud --autoconfig {keys} | {tint2} | {all}
