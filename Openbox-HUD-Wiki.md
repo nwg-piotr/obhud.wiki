@@ -9,7 +9,7 @@ command. Furthermore - assigning a command in [Tint2](https://gitlab.com/o9000/t
 preferences allows to see alerts concerning the AC and
 battery state, and also suspend on critical battery level.
 
-In 0.1.8 version the Timer / Stopwatch feature was added. If you've just upgraded from a prior version, please run `obhud --autoconfig tint2` to add the Tint2 executor.
+In the 0.1.8 version the Timer / Stopwatch feature was added. If you've just upgraded from a prior version, please run `obhud --autoconfig tint2` to add the Tint2 executor.
 
 ![preview](http://nwg.pl/obhud/images/preview1.png)
 
