@@ -130,7 +130,13 @@ Click `Stopwatch` to start the stopwatch:
 
 or enter time and start the timer:
 
-![Timer](http://nwg.pl/obhud/images/timer-timer.png)
+![Timer](http://nwg.pl/obhud/images/timer-running.png)
+
+Click `Clear&Close` to abort current timer / stopwatch.
+
+When the Timer stops counting down, you'll hear the alarm sound and see the notification:
+
+![Timer](http://nwg.pl/obhud/images/timer-alarm.png)
 
 ## Commands description
 
