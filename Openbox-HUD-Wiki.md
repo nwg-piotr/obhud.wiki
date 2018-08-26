@@ -30,14 +30,14 @@ Adds all the necessary keybindings in `~/home/config/openbox/rc.xml` and configu
 ````
 obhud --autoconfig keys
 ````
-Only adds keybindings and the Timer/Stopwatch executor in `~/home/config/openbox/rc.xml`. The executor may be edited or removed in Tint2 settings.
+Only adds keybindings in `~/home/config/openbox/rc.xml`.
 
 **3:**
 
 ````
 obhud --autoconfig tint2
 ````
-Only adds event-related commands in `~/home/config/tint2/tint2rc`.
+Only adds event-related commands and the Timer/Stopwatch executor in `~/home/config/tint2/tint2rc`. Edit or remove if necessary in Tint2 settings.
 
 ## Commands
 Read below if you'd like to configure commands on your own.
