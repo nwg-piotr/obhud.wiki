@@ -124,6 +124,14 @@ This will display a simple dialog window:
 
 ![Timer dialog](http://nwg.pl/obhud/images/timer-gui.png)
 
+Click `Stopwatch` to start the stopwatch:
+
+![Stopwatch](http://nwg.pl/obhud/images/timer-stopwatch.png)
+
+or enter time and start the timer:
+
+![Timer](http://nwg.pl/obhud/images/timer-timer.png)
+
 ## Commands description
 
 ### obhud --volume up
