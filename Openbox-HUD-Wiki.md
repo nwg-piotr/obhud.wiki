@@ -114,6 +114,12 @@ Tint2 preferences:
 
 ![tint2](http://nwg.pl/obhud/images/tint2.png)
 
+## Timer / Stopwatch
+
+This feature uses the Tint2 executor to display time. Click the executor:
+
+![Timer not set](http://nwg.pl/obhud/images/timer-not-set.png)
+
 ## Commands description
 
 ### obhud --volume up
