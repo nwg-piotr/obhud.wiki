@@ -128,7 +128,7 @@ Click `Stopwatch` to start the stopwatch:
 
 ![Stopwatch](http://nwg.pl/obhud/images/timer-stopwatch.png)
 
-or enter time and start the timer:
+or enter time and click `Start timer`:
 
 ![Timer](http://nwg.pl/obhud/images/timer-running.png)
 
