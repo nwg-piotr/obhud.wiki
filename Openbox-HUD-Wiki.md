@@ -120,6 +120,10 @@ This feature uses the Tint2 executor to display time. Click the executor:
 
 ![Timer not set](http://nwg.pl/obhud/images/timer-not-set.png)
 
+This will display a simple dialog window:
+
+![Timer dialog](http://nwg.pl/obhud/images/timer-gui.png)
+
 ## Commands description
 
 ### obhud --volume up
