@@ -138,6 +138,36 @@ When the Timer stops counting down, you'll hear the alarm sound and see the noti
 
 ![Timer](http://nwg.pl/obhud/images/timer-alarm.png)
 
+### Timer / stopwatch setup
+
+Running the `obhud --autoconfig tint2` command will add the following at the very end of your `~/config/tint2/tint2rc` file:
+
+````
+#-------------------------------------
+# Executor 99
+execp = new
+execp_command = ~/.config/obhud/timer.sh
+execp_interval = 1
+execp_has_icon = 0
+execp_cache_icon = 0
+execp_continuous = 0
+execp_markup = 0
+execp_tooltip = 
+execp_lclick_command = obhud --timer gui
+execp_rclick_command = 
+execp_mclick_command = 
+execp_uwheel_command = 
+execp_dwheel_command = 
+execp_font = Cantarell 9
+execp_font_color = #ffffff 100
+execp_padding = 0 0
+execp_background_id = 5
+execp_centered = 1
+execp_icon_w = 0
+execp_icon_h = 0
+````
+After opening Tint2 configuration the executor should be renumbered automatically and moved to a proper place. Feel free to adjust its look to your needs. *Note: the `obhud --autoconfig tint2` does not remove the executor. If found, it will not be added/modified. To reset it to defaults, you'll have to remove it from the `~/config/tint2/tint2rc` manually!*
+
 ## Commands description
 
 ### obhud --volume up
