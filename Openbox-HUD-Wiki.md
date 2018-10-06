@@ -296,7 +296,8 @@ the [obhud](https://aur.archlinux.org/packages/obhud) package in AUR.
 Feel free to make packages for other Linux distributions. Just let me
 know for them to be linked here.
 
-**Optional dependencies**
+### Optional dependencies
+
 The [light-git](https://github.com/haikarainen/light) (AUR) package may be of use if brightness keys don't work for you. If found, `light` will be used instead of `xbacklight` to increase/decrease the brightness level. **Should work with Radeon graphics**, which does not work with `xbacklight`.
 
 ## Configuration
