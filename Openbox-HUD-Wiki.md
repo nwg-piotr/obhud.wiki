@@ -314,13 +314,16 @@ volume_down = amixer set Master 10%%- -q
 volume_toggle = amixer set Master toggle -q
 brightness_up = xbacklight +10
 brightness_down = xbacklight -10
+light_increase = light -A 10
+light_decrease = light -U 10
 touchpad_on = synclient TouchpadOff=0
 touchpad_off = synclient TouchpadOff=1
-
 ```` 
+`light_increase` and `light_decrease` commands are used with the `light-git` package installed. In such case `brightness_up` and `brightness_down` commands will be ignored.
+
 ## Troubleshooting
-For the `xbacklight` command to work, you may need the 
-`/etc/X11/xorg.conf.d/10-backlight.conf` file:
+For the `xbacklight` command to work, you may need the `/etc/X11/xorg.conf.d/10-backlight.conf` file:
+
 ````commandline
 Section "Device"
     Identifier  "Card0"
@@ -328,4 +331,4 @@ Section "Device"
     Option      "Backlight"  "intel_backlight"
 EndSection
 ````
-
+If it doesn't work, just install the `light-git` package mentioned above.
