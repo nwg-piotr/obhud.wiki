@@ -298,7 +298,7 @@ know for them to be linked here.
 
 ### Optional dependencies
 
-The [light-git](https://github.com/haikarainen/light) (AUR) package may be of use if brightness keys don't work for you. If found, `light` will be used instead of `xbacklight` to increase/decrease the brightness level. **Should work with Radeon graphics**, which does not work with `xbacklight`.
+The `light` package may be of use if brightness keys don't work for you. If found, `light` will be used instead of `xbacklight` to increase/decrease the brightness level. **Should work with Radeon graphics**, which does not work with `xbacklight`.
 
 ## Configuration
 If you'd like to change default bash comands (e.g. to 
